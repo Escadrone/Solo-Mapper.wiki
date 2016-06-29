@@ -1,6 +1,5 @@
-#Configurer les paramètres de connexion entre le drone et le Sony QX1
 
-	Cette étape vous concerne si vous avez acheté le QX1 par un autre biais que nous ou en amont de la livraison machine.
+	Cette étape vous concerne si vous avez acheté le QX1 par un autre biais qu'Escadrone nous ou en amont de la livraison machine.
 
 Pour que le Raspberry Pi puisse reconnaître votre appareil photo, vous devez lui indiquer son SSID et
 son password Wifi. Vous les trouverez à l’intérieur du couvercle de l’appareil ainsi que dans la notice
